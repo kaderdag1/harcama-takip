@@ -4,7 +4,9 @@ Harcamalarınızı kategoriye göre kaydedip toplamı ve dağılımı anında g�
 
 Bu proje, *"Web Geliştirme; Yapay Zeka Proje Yönergesi"* kapsamında yapay zeka (Claude) desteğiyle hazırlanmıştır.
 
-🔗 **Canlı demo:** https://KENDI-SITE-ADINIZ.netlify.app  ← *(yayına aldıktan sonra kendi linkinizle değiştirin)*
+🔗 **Canlı demo:** https://harcama-takip-h7ga.netlify.app
+
+📦 **GitHub:** https://github.com/kaderdag1/harcama-takip
 
 ![Uygulama ekran görüntüsü](docs/ekran-goruntusu.png)
 
@@ -45,7 +47,7 @@ Bu proje, *"Web Geliştirme; Yapay Zeka Proje Yönergesi"* kapsamında yapay zek
 
 1. **Projeyi indirin:**
    ```bash
-   git clone https://github.com/KULLANICI-ADINIZ/harcama-takip.git
+   git clone https://github.com/kaderdag1/harcama-takip.git
    cd harcama-takip
    ```
 2. **Bağımlılıkları yükleyin:**
